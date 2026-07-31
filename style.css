@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    color: white;
+    background-color: rgb(32, 32, 32);
+}
+
+.header {
+    text-align: center;
+    padding: 50px;
+}
+
+.answer-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+}
+
+.result-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-indent: 25px;
+}
